@@ -1,0 +1,23 @@
+const products = [
+    {title: "Ноутбук", price: 50000},
+    {title: "Мышка", price: 1000},
+    {title: "Чехол", price: 500}
+];
+
+// Выведите название второго товара (должна быть Мышка) по номеру.
+console.log(products[1].title);
+
+// Через for...of выведите название и цену каждого товара.
+for(const product of products){
+    console.log(product.title, product.price);
+}
+
+// Через for...of посчитайте сумму всех цен. Должно получиться 51500.
+let total = 0;
+for(const product of products){
+   total = total + product.price;
+}
+console.log(total);
+
+// Через filter оставьте товары дороже 700 и выведите их количество.
+console.log(products.filter(product => product.price > 700).length);
