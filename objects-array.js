@@ -21,3 +21,6 @@ console.log(total);
 
 // Через filter оставьте товары дороже 700 и выведите их количество.
 console.log(products.filter(product => product.price > 700).length);
+
+const titles = products.map(product => product.title);
+console.log(titles);
