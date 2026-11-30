@@ -24,3 +24,21 @@ console.log(products.filter(product => product.price > 700).length);
 
 const titles = products.map(product => product.title);
 console.log(titles);
+
+const prices = products.map(product => product.price);
+console.log(prices);
+
+const result = products
+    .filter(product => product.price > 500)
+    .map(product => product.title);
+
+console.log(result);
+
+products.push({title: "Кабель", price: 600});
+console.log(products);
+
+const result2 = products
+    .filter(product => product.price > 700)
+    .map(product => product.title);
+
+    console.log(result);
