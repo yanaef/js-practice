@@ -19,6 +19,9 @@ for(const product of products){
 }
 console.log(total);
 
+const totalPrice = products.reduce((sum, product) => sum + product.price, 0);
+console.log(totalPrice);
+
 // Через filter оставьте товары дороже 700 и выведите их количество.
 console.log(products.filter(product => product.price > 700).length);
 
@@ -37,8 +40,18 @@ console.log(result);
 products.push({title: "Кабель", price: 600});
 console.log(products);
 
+products.push({title: "Товар700", price: 700});
+products.push({title: "Товар701", price: 701});
+
 const result2 = products
     .filter(product => product.price > 700)
     .map(product => product.title);
+   
+console.log(result2);
 
-    console.log(result);
+const numbers = [3, 7, 10, 5];
+const totalSum = numbers.reduce((sum, number)=> sum + number, 0);
+console.log(totalSum);
+
+const maxPrice = products.reduce((max, product) => Math.max(max, product.price), 0)
+console.log(maxPrice);
