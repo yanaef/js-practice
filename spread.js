@@ -58,7 +58,8 @@ if(found9){
 }
 
 function isPasswordValid(password) {
-    return password.length >= 8 && password.length <=20 ;
+    const length = password.trim().length;
+    return length >= 8 && length <=20 ;
 }
 
 console.log(isPasswordValid("1234567"));
