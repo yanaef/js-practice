@@ -51,3 +51,30 @@ function findMax(numbers) {
 console.log(findMax([1,3,5]));
 console.log(findMax([-5, -2]));
 console.log(findMax([]));
+
+function countVowels(str){
+    let count = 0
+    for(let i = 0; i < str.length; i++) {
+        if('aeiou'.includes(str[i].toLowerCase())){
+            count++;
+        }      
+    }
+    return count;
+}
+
+console.log(countVowels('banana'));
+console.log(countVowels('sky'));
+console.log(countVowels(''));
+
+function longestWord(words) {
+    let maxLetters = "";
+    for(const word of words){
+        if(word.length > maxLetters.length){
+            maxLetters = word;
+        }
+    } 
+    return maxLetters;
+}
+
+console.log(longestWord(["кот", "жираф", "ёж"]));
+console.log(longestWord([]));
