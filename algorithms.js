@@ -78,3 +78,30 @@ function longestWord(words) {
 
 console.log(longestWord(["кот", "жираф", "ёж"]));
 console.log(longestWord([]));
+
+function getPositive(numbers) {
+    const positiveNumbers = [];
+    for(const number of numbers){
+        if(number > 0){
+            positiveNumbers.push(number);
+        } 
+    }
+    return positiveNumbers;
+}
+
+console.log(getPositive([3, -1, 0, 7]));
+console.log(getPositive([]));
+
+function countLetter(str, letter) {
+    let count = 0;
+    for(let i = 0; i < str.length; i++){
+        if(str[i].toLowerCase() === letter.toLowerCase()){
+            count++;
+        }
+    }
+    return count;
+}
+
+console.log(countLetter("Анна", "а"));
+console.log(countLetter("молоко", "О"));
+console.log(countLetter("", "а"));
